@@ -1,0 +1,1216 @@
+/*==================================================
+RESPONSIVE.CSS V2
+==================================================*/
+
+/*==============================
+LAPTOP
+==============================*/
+
+@media (max-width:1200px){
+
+.container{
+
+    width:92%;
+
+}
+
+.hero-container{
+
+    gap:50px;
+
+}
+
+.hero-title{
+
+    font-size:54px;
+
+}
+
+.about-wrapper{
+
+    gap:50px;
+
+}
+
+.services-grid{
+
+    gap:25px;
+
+}
+
+.portfolio-grid{
+
+    gap:25px;
+
+}
+
+}
+
+/*==============================
+TABLET
+==============================*/
+
+@media (max-width:992px){
+
+section{
+
+    padding:90px 0;
+
+}
+
+.section-heading h2{
+
+    font-size:40px;
+
+}
+
+.navbar{
+
+    height:80px;
+
+}
+
+nav ul{
+
+    gap:22px;
+
+}
+
+.hero-container{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+.hero-content{
+
+    order:2;
+
+}
+
+.hero-image{
+
+    order:1;
+
+}
+
+.hero-image img{
+
+    width:340px;
+
+}
+
+.hero-role{
+
+    justify-content:center;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.social-links{
+
+    justify-content:center;
+
+}
+
+.hero-description{
+
+    margin:auto auto 35px;
+
+}
+
+.about-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+.about-image{
+
+    max-width:450px;
+
+    margin:auto;
+
+}
+
+.services-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.portfolio-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-container{
+
+    grid-template-columns:1fr;
+
+    gap:50px;
+
+}
+
+}
+
+/*==================================================
+MOBILE DEVICES
+==================================================*/
+
+@media (max-width:768px){
+
+section{
+
+    padding:80px 0;
+
+}
+
+.hamburger{
+
+    display:flex;
+
+}
+
+.theme-toggle{
+    margin-right: 15px;
+}
+
+/*==========================
+NAVBAR
+==========================*/
+
+.navbar{
+
+    height:75px;
+
+}
+
+nav{
+
+    display:none;
+
+}
+
+header .btn-primary{
+
+    display:none;
+
+}
+
+/*==========================
+HEADINGS
+==========================*/
+
+.section-heading{
+
+    margin-bottom:50px;
+
+}
+
+.section-heading h5{
+
+    font-size:15px;
+
+}
+
+.section-heading h2{
+
+    font-size:34px;
+
+}
+
+/*==========================
+HERO
+==========================*/
+
+.hero{
+
+    padding-top:120px;
+
+    text-align:center;
+
+}
+
+.hero-container{
+
+    gap:50px;
+
+}
+
+.hero-title{
+
+    font-size:42px;
+
+}
+
+.hero-role{
+
+    justify-content:center;
+
+}
+
+.hero-description{
+
+    font-size:15px;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.hero-buttons a{
+
+    width:220px;
+
+}
+
+.social-links{
+
+    justify-content:center;
+
+}
+
+.hero-image img{
+
+    width:290px;
+
+}
+
+/*==========================
+ABOUT
+==========================*/
+
+.about-wrapper{
+
+    gap:50px;
+
+}
+
+.about-content{
+
+    text-align:center;
+
+}
+
+.about-content h3{
+
+    font-size:30px;
+
+}
+
+.about-buttons{
+
+    justify-content:center;
+
+}
+
+/*==========================
+SERVICES
+==========================*/
+
+.services-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.service-card{
+
+    padding:35px 25px;
+
+}
+
+/*==========================
+PORTFOLIO
+==========================*/
+
+.portfolio-filter{
+
+    gap:10px;
+
+}
+
+.portfolio-filter button{
+
+    padding:10px 18px;
+
+    font-size:14px;
+
+}
+
+.portfolio-card img{
+
+    height:250px;
+
+}
+
+/*==========================
+CONTACT
+==========================*/
+
+.contact-info{
+
+    text-align:center;
+
+}
+
+.info-box{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.contact-form{
+
+    padding:30px 20px;
+
+}
+
+/*==========================
+FOOTER
+==========================*/
+
+.footer{
+
+    text-align:center;
+
+}
+
+.footer-content h2{
+
+    font-size:28px;
+
+}
+
+.footer-social{
+
+    justify-content:center;
+
+}
+
+.scroll-top{
+
+    width:50px;
+
+    height:50px;
+
+    right:18px;
+
+    bottom:18px;
+
+}
+
+}
+.whatsapp-float{
+    right:20px;
+    bottom:20px;
+}
+
+@media (max-width:768px){
+
+    .whatsapp-float{
+
+        width:55px;
+        height:55px;
+        font-size:28px;
+
+        right:15px;
+        bottom:15px;
+
+    }
+
+}
+
+/*==================================================
+SMALL MOBILE DEVICES
+==================================================*/
+
+@media (max-width:576px){
+
+.container{
+
+    width:94%;
+
+}
+
+section{
+
+    padding:70px 0;
+
+}
+
+/*==========================
+HEADINGS
+==========================*/
+
+.section-heading h2{
+
+    font-size:30px;
+
+}
+
+.section-heading h5{
+
+    font-size:14px;
+
+}
+
+/*==========================
+LOGO
+==========================*/
+
+.logo{
+
+    font-size:24px;
+
+}
+
+/*==========================
+BUTTONS
+==========================*/
+
+.btn-primary,
+
+.btn-secondary{
+
+    width:100%;
+
+    padding:15px;
+
+    justify-content:center;
+
+}
+
+/*==========================
+HERO
+==========================*/
+
+.hero{
+
+    padding-top:110px;
+
+}
+
+.hero-title{
+
+    font-size:34px;
+
+    line-height:1.3;
+
+}
+
+.hero-role{
+
+    gap:10px;
+
+}
+
+.hero-role span{
+
+    font-size:13px;
+
+    padding:8px 14px;
+
+}
+
+.hero-description{
+
+    font-size:14px;
+
+}
+
+.hero-image img{
+
+    width:240px;
+
+    border-radius:22px;
+
+}
+
+/*==========================
+ABOUT
+==========================*/
+
+.about-content h3{
+
+    font-size:26px;
+
+}
+
+.experience-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.about-buttons{
+
+    flex-direction:column;
+
+}
+
+.about-buttons a{
+
+    width:100%;
+
+}
+
+/*==========================
+SKILLS
+==========================*/
+
+.skill-title{
+
+    font-size:14px;
+
+}
+
+/*==========================
+SERVICES
+==========================*/
+
+.service-card{
+
+    padding:30px 20px;
+
+}
+
+.service-icon{
+
+    width:75px;
+
+    height:75px;
+
+    font-size:30px;
+
+}
+
+.service-card h3{
+
+    font-size:24px;
+
+}
+
+/*==========================
+PORTFOLIO
+==========================*/
+
+.portfolio-filter{
+
+    justify-content:center;
+
+}
+
+.portfolio-filter button{
+
+    width:100%;
+
+}
+
+.portfolio-card img{
+
+    height:220px;
+
+}
+
+.portfolio-overlay h3{
+
+    font-size:22px;
+
+}
+
+/*==========================
+CONTACT
+==========================*/
+
+.contact-info h3{
+
+    font-size:30px;
+
+}
+
+.info-box{
+
+    padding:18px;
+
+}
+
+.info-box i{
+
+    width:55px;
+
+    height:55px;
+
+    font-size:22px;
+
+}
+
+.contact-form{
+
+    padding:25px 18px;
+
+}
+
+.contact-form input,
+
+.contact-form textarea{
+
+    padding:15px;
+
+}
+
+/*==========================
+FOOTER
+==========================*/
+
+.footer{
+
+    padding:60px 0 30px;
+
+}
+
+.footer-content h2{
+
+    font-size:26px;
+
+}
+
+.footer-social{
+
+    gap:12px;
+
+}
+
+.footer-social a{
+
+    width:45px;
+
+    height:45px;
+
+    font-size:18px;
+
+}
+
+.copyright{
+
+    font-size:13px;
+
+}
+
+.scroll-top{
+
+    width:45px;
+
+    height:45px;
+
+    right:15px;
+
+    bottom:15px;
+
+    font-size:20px;
+
+}
+
+}
+
+/*==================================================
+EXTRA SMALL DEVICES
+==================================================*/
+
+@media (max-width:400px){
+
+.hero-title{
+
+    font-size:30px;
+
+}
+
+.hero-image img{
+
+    max-width:220px;
+
+}
+
+@media (max-width:480px){
+
+.hero-image img{
+
+    max-width:180px;
+
+}
+
+}
+.section-heading h2{
+
+    font-size:28px;
+
+}
+
+.service-card h3{
+
+    font-size:22px;
+
+}
+
+.portfolio-card img{
+
+    height:200px;
+
+}
+
+.contact-info h3{
+
+    font-size:26px;
+
+}
+
+}
+
+/*==================================================
+LANDSCAPE PHONES
+==================================================*/
+
+@media (max-height:600px){
+
+.hero{
+
+    min-height:auto;
+
+    padding:140px 0 80px;
+
+}
+
+}
+/* Statistics */
+
+@media(max-width:768px){
+
+.stats-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:500px){
+
+.stats-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:768px){
+
+.shape3{
+
+    width:140px;
+
+    height:140px;
+
+}
+
+.shape1{
+
+    width:100px;
+
+    height:100px;
+
+}
+
+.shape5{
+
+    display:none;
+
+}
+
+}
+
+/*==================================================
+PORTFOLIO RESPONSIVE - SESSION 7 PART 3D
+==================================================*/
+
+
+/*=========================================
+TABLET
+=========================================*/
+
+@media (max-width: 1024px) {
+
+    .portfolio-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+
+    }
+
+    .portfolio-card > img {
+
+        min-height: 300px;
+
+    }
+
+    .portfolio-overlay {
+
+        padding: 22px;
+
+    }
+
+    .portfolio-overlay h3 {
+
+        font-size: 21px;
+
+    }
+
+}
+
+
+/*=========================================
+MOBILE
+=========================================*/
+
+@media (max-width: 768px) {
+
+    .portfolio {
+
+        overflow: hidden;
+
+    }
+
+
+    /* Portfolio Grid */
+
+    .portfolio-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+    }
+
+
+    /* Portfolio Card */
+
+    .portfolio-card {
+
+        width: 100%;
+
+        min-height: 300px;
+
+    }
+
+
+    .portfolio-card > img {
+
+        width: 100%;
+
+        height: 330px;
+
+        min-height: 0;
+
+        object-fit: cover;
+
+    }
+
+
+    /* Overlay */
+
+    .portfolio-overlay {
+
+        padding: 20px;
+
+    }
+
+
+    .portfolio-overlay h3 {
+
+        font-size: 21px;
+
+    }
+
+
+    .portfolio-overlay p {
+
+        font-size: 13px;
+
+    }
+
+
+    /* Filter */
+
+    .portfolio-filter {
+
+        display: flex;
+
+        flex-wrap: nowrap;
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+
+        gap: 10px;
+
+        padding: 5px 2px 12px;
+
+        margin-bottom: 25px;
+
+        scrollbar-width: none;
+
+        -webkit-overflow-scrolling: touch;
+
+    }
+
+
+    .portfolio-filter::-webkit-scrollbar {
+
+        display: none;
+
+    }
+
+
+    .portfolio-filter button {
+
+        flex: 0 0 auto;
+
+        white-space: nowrap;
+
+        padding: 10px 17px;
+
+        font-size: 13px;
+
+    }
+
+
+    /* View Project */
+
+    .view-project {
+
+        padding: 9px 16px;
+
+    }
+
+}
+
+
+/*=========================================
+SMALL MOBILE
+=========================================*/
+
+@media (max-width: 480px) {
+
+    .portfolio-grid {
+
+        gap: 15px;
+
+    }
+
+
+    .portfolio-card {
+
+        border-radius: 14px;
+
+    }
+
+
+    .portfolio-card > img {
+
+        height: 280px;
+
+    }
+
+
+    .portfolio-overlay {
+
+        padding: 17px;
+
+    }
+
+
+    .portfolio-overlay h3 {
+
+        font-size: 19px;
+
+    }
+
+
+    .portfolio-overlay p {
+
+        margin-bottom: 12px;
+
+        font-size: 12px;
+
+    }
+
+
+    .project-type {
+
+        margin-bottom: 7px;
+
+    }
+
+
+    .view-project {
+
+        padding: 8px 14px;
+
+        font-size: 12px;
+
+    }
+
+}
+/*=========================================
+LIGHTBOX MOBILE
+=========================================*/
+
+@media (max-width: 768px) {
+
+    .lightbox {
+
+        padding: 20px;
+
+    }
+
+
+    .lightbox img {
+
+        max-width: 94%;
+
+        max-height: 78%;
+
+        border-radius: 10px;
+
+    }
+
+
+    .lightbox-close {
+
+        top: 15px;
+
+        right: 18px;
+
+        font-size: 34px;
+
+    }
+
+
+    .lightbox-prev,
+    .lightbox-next {
+
+        width: 44px;
+
+        height: 44px;
+
+        font-size: 18px;
+
+    }
+
+
+    .lightbox-prev {
+
+        left: 10px;
+
+    }
+
+
+    .lightbox-next {
+
+        right: 10px;
+
+    }
+
+
+    .lightbox-counter {
+
+        bottom: 18px;
+
+        padding: 8px 15px;
+
+        font-size: 12px;
+
+    }
+
+}
+
+/*========================================
+  SESSION 9 – PART 2
+  MOBILE FILTER
+========================================*/
+
+@media (max-width: 600px) {
+
+    .portfolio-filter {
+        gap: 8px;
+        margin: 28px auto 35px;
+        padding: 0 10px;
+    }
+
+    .portfolio-filter button {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+}
+
+/*========================================
+  SESSION 9 – PART 4
+  RESPONSIVE PORTFOLIO GRID
+========================================*/
+
+@media (max-width: 768px) {
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .portfolio-card > img {
+        aspect-ratio: 4 / 3;
+    }
+
+}
+
+
+/*========================================
+  SMALL MOBILE
+========================================*/
+
+@media (max-width: 520px) {
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .portfolio-card > img {
+        aspect-ratio: 16 / 10;
+    }
+
+}
+/*==================================================
+END OF RESPONSIVE.CSS
+==================================================*/
