@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nidukanethsara.github.io/Niduka-Nethsara-portfolio/sitemap.xml
